@@ -680,7 +680,7 @@ export const siteConfig: SiteConfig = {
       items: [],
     },
     preContact: {
-      eyebrow: 'Pré-contato',
+      eyebrow: 'Contato inicial',
       title: 'Prepare seu pedido de agendamento em três passos.',
       subtitle:
         'Responda às três perguntas rápidas para organizar sua mensagem antes de conversar.',
@@ -690,9 +690,9 @@ export const siteConfig: SiteConfig = {
         'Qual é o melhor período para retorno?',
       ],
       objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
+        'Perder a barriga da menopausa',
+        'Melhorar o sono e a energia',
+        'Organizar a alimentação',
         'Outro objetivo',
       ],
       modalityOptions: [
@@ -727,22 +727,22 @@ export const siteConfig: SiteConfig = {
         {
           question: 'Como funciona a primeira consulta?',
           answer:
-            'O encontro começa com uma conversa detalhada sobre sua rotina, preferências alimentares, horários, histórico de saúde e prática de exercícios. A partir dessa escuta, construímos juntos um planejamento compatível com a sua realidade.',
+            'A primeira consulta começa com uma conversa detalhada sobre sua rotina, preferências alimentares, horários, sono, histórico de saúde e sintomas da menopausa. A partir disso, a Viviane monta um plano alimentar individualizado para o seu momento.',
         },
         {
           question: 'Como acontece o atendimento online?',
           answer:
-            'A consulta é realizada por videochamada em horário reservado, com o mesmo tempo de escuta e cuidado do atendimento presencial. Todo o material de orientação é compartilhado em formato digital de fácil leitura.',
+            'A consulta é realizada por videochamada em horário reservado, com o mesmo tempo de escuta e cuidado do atendimento presencial. Você recebe o plano alimentar e as orientações por escrito após o encontro.',
         },
         {
           question: 'Preciso seguir um cardápio fechado todos os dias?',
           answer:
-            'Não. A proposta prioriza combinações flexíveis e listas de substituições claras, para que você saiba adaptar refeições em dias atípicos, compromissos fora de casa ou variações de rotina.',
+            'Não. A proposta prioriza combinações flexíveis e listas de substituições claras, para que você saiba o que comer no dia a dia sem rigidez e sem dietas malucas.',
         },
         {
           question: 'Como solicito o agendamento de um horário?',
           answer:
-            'Você pode usar o fluxo de pré-contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
+            'Você pode usar o fluxo de contato inicial nesta página para organizar seu objetivo, preferência de modalidade e período, e enviar a mensagem pronta pelo WhatsApp.',
         },
       ],
     },
@@ -757,33 +757,33 @@ export const siteConfig: SiteConfig = {
   },
   contact: {
     whatsapp: {
-      number: '',
-      display: 'WhatsApp configurável para atendimento',
+      number: '5521966258553',
+      display: '(21) 96625-8553',
       defaultMessage:
-        'Olá, gostaria de consultar informações sobre agendamento nutricional.',
+        'Olá, Viviane! Vi seu Instagram e gostaria de saber como funciona o Método Ajuste Metabólico 40+!',
       baseUrl: '',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@nutrivivi.boniolo',
+      url: 'https://www.instagram.com/nutrivivi.boniolo/',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Horários a combinar no agendamento',
   },
   location: {
     eyebrow: 'Localização',
     title: 'Espaço de atendimento presencial.',
     subtitle:
-      'Estrutura preparada para exibir endereço completo, fotografia do local, mapa interativo e links de rota quando configurados.',
+      'O endereço do consultório é informado no agendamento pelo WhatsApp.',
     addressConfirmed: false,
-    demoTitle: 'Localização demonstrativa — endereço configurável',
+    demoTitle: 'Atendimento online e presencial',
     demoSubtitle:
-      'No ambiente demonstrativo, nenhum endereço real é atribuído. Ao personalizar este modelo, insira aqui o endereço confirmado do consultório para ativar o mapa e as rotas.',
+      'O endereço do consultório é informado no agendamento pelo WhatsApp.',
     demoMapLabel:
-      'Mapa interativo do Google Maps (visualização regional demonstrativa até a confirmação do endereço)',
+      'Mapa interativo do Google Maps',
     clinicName: '',
     address: {
       street: '',
@@ -818,7 +818,7 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
+    demoMode: false,
     demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
     demoActionNotices: {
       whatsapp:
