@@ -107,15 +107,7 @@ export function PreContato({
                 <span className="text-sand">WhatsApp:</span>{' '}
                 {contact.whatsapp.display}
               </p>
-              <p>
-                <span className="text-sand">E-mail:</span>{' '}
-                <a
-                  href={contact.email.mailto}
-                  className="underline decoration-sand/50 underline-offset-4 hover:text-canvas transition-colors"
-                >
-                  {contact.email.address}
-                </a>
-              </p>
+              {contact.email.address && contact.email.mailto ? (<p><span className="text-sand">E-mail:</span>{' '}<a href={contact.email.mailto} className="underline decoration-sand/50 underline-offset-4 hover:text-canvas transition-colors">{contact.email.address}</a></p>) : null}
             </div>
           </Reveal>
 
