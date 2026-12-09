@@ -424,9 +424,9 @@ export const siteConfig: SiteConfig = {
           details:
             'Acompanhamento para mulheres 40+ que sentem os efeitos da menopausa no corpo, no sono e no humor, com orientações alimentares ajustadas a essa fase da vida.',
           focusPoints: [
-            'Leitura integrada do contexto clínico e alimentar',
-            'Ajustes graduais respeitando tolerâncias individuais',
-            'Atenção à qualidade nutricional das refeições',
+            'Atenção à barriga da menopausa e ao metabolismo',
+            'Orientações para sono, energia e disposição',
+            'Ajustes alimentares para cada fase do climatério',
           ],
           image: {
             src: areaClinicaImg,
@@ -435,11 +435,11 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'nutricao-esportiva',
+          id: 'ajuste-metabolico-40',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Método Ajuste Metabólico 40+',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'O método da Viviane para perder a barriga da menopausa com alimentação prática e constância.',
           details:
             'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
           focusPoints: [
