@@ -149,7 +149,7 @@ function InteractiveGoogleMap({
 export function Localizacao() {
   const { location, contact, settings } = siteConfig;
   const { notifyDemo } = useDemoNotice();
-  const showRealLocation = !settings.demoMode && location.addressConfirmed;
+  const showRealLocation = !settings.demoMode && location.addressConfirmed; const mapsApiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string | undefined;
 
   const mapFooterLabel = showRealLocation
     ? [location.clinicName, location.address.cityState].filter(Boolean).join(' · ') ||
@@ -246,25 +246,12 @@ export function Localizacao() {
                     );
                   }
 
-                  return (
-                    <button
-                      key={route.id}
-                      type="button"
-                      onClick={() => notifyDemo(settings.demoActionNotices.maps)}
-                      className="inline-flex items-center gap-2.5 px-5 py-2.5 text-sm font-medium bg-sage/55 text-forest border border-forest/20 hover:border-forest rounded-sm transition-colors duration-200 whitespace-nowrap"
-                    >
-                      <BrandIcon name={route.id} className="w-4 h-4" />
-                      <span>{route.label}</span>
-                    </button>
-                  );
+                  return null;
                 })}
               </div>
             </div>
 
-            <InteractiveGoogleMap
-              showRealLocation={showRealLocation}
-              label={mapFooterLabel}
-            />
+            {mapsApiKey ? (<InteractiveGoogleMap showRealLocation={showRealLocation} label={mapFooterLabel} />) : null}
           </Reveal>
         </div>
       </div>
