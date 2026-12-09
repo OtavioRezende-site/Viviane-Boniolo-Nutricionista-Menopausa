@@ -322,10 +322,10 @@ export const siteConfig: SiteConfig = {
     bio: {
       eyebrow: 'Apresentação',
       heading: 'Conheça Viviane Boniolo',
-      lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
+      lead: 'Nutricionista especializada em menopausa e mulher 40+, criadora do Método Ajuste Metabólico 40+.',
       paragraphs: [
-        'O trabalho de Viviane Boniolo parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'O trabalho de Viviane Boniolo parte do entendimento de que cada mulher 40+ carrega uma rotina única de horários, responsabilidades, sono e preferências, e que a menopausa muda a forma como o corpo responde à alimentação.',
+        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida, unindo atenção ao climatério, constância e prática.',
       ],
       pillars: [
         {
@@ -334,7 +334,7 @@ export const siteConfig: SiteConfig = {
         },
         {
           label: 'Possibilidade prática',
-          description: 'Caminhos pensados para funcionar em casa, no trabalho e na prática esportiva.',
+          description: 'Caminhos pensados para funcionar em casa, no trabalho e na rotina real.',
         },
         {
           label: 'Relação com a comida',
@@ -411,18 +411,18 @@ export const siteConfig: SiteConfig = {
   content: {
     areas: {
       eyebrow: 'Áreas de atuação',
-      title: 'Frentes de cuidado pensadas para diferentes momentos.',
+      title: 'Cuidado nutricional para a menopausa e para mulheres 40+.',
       subtitle:
         'Selecione uma área para conhecer o foco das orientações e como o planejamento se adapta a cada demanda.',
       items: [
         {
-          id: 'nutricao-clinica',
+          id: 'menopausa-e-climaterio',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Menopausa e climatério',
           shortDescription:
-            'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
+            'Cuidado nutricional para atravessar a menopausa com mais energia, sono melhor e menos inchaço.',
           details:
-            'Avaliação cuidadosa de sintomas, histórico familiar, marcadores laboratoriais e hábitos diários para estruturar orientações alimentares compatíveis com a promoção da saúde e bem-estar geral.',
+            'Acompanhamento para mulheres 40+ que sentem os efeitos da menopausa no corpo, no sono e no humor, com orientações alimentares ajustadas a essa fase da vida.',
           focusPoints: [
             'Leitura integrada do contexto clínico e alimentar',
             'Ajustes graduais respeitando tolerâncias individuais',
