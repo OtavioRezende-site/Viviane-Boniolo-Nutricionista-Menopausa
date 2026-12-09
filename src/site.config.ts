@@ -1,6 +1,6 @@
 import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
 import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-const portraitMarinaImg = 'https://images.weserv.nl/?url=scontent-gig4-2.cdninstagram.com/v/t51.82787-15/944226573_18183320992453391_4266055565327544483_n.jpg%3Fstp%3Ddst-jpg_e15_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0NTAyMTQ0ODY4NjQ5MDY1ODE4MTgzMzIwOTg5NDUzMzkx.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3D58cdad%26efg%3DeyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%253D%26_nc_ohc%3DRS4B82pVcSYQ7kNvwEW4NE-%26_nc_oc%3DAdr43z7iitBSF9Xf-E6Q0uDUhkdghsrrg_FQ4vl9PEB98Wee_azj2SCe0E0ujvjjvLIjfzwAH2de7ovPO_AX0lM_%26_nc_zt%3D23%26_nc_ht%3Dscontent-gig4-2.cdninstagram.com%26_nc_gid%3Dt0tXC4qKtAgPG-HOsGjXcg%26_nc_ss%3D7b7a8%26_nc_ct%3DFQQ1Ciw8FQgVDiUEAAAA%26oh%3D00_AQX03iKwvbvTLnyzNB3I1iJYgBkjT5Xq_oI2u5qGzKTqrg%26oe%3D6B1F5AD3&w=900&h=846&fit=cover&a=top&output=jpg&q=85';
+import portraitMarinaImg from './assets/images/retrato-viviane-boniolo-site.jpg';
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
