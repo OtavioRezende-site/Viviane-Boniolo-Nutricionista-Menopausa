@@ -1,6 +1,6 @@
 import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
 import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
+const portraitMarinaImg = 'https://images.weserv.nl/?url=scontent-gig4-2.cdninstagram.com/v/t51.82787-15/944226573_18183320992453391_4266055565327544483_n.jpg%3Fstp%3Ddst-jpg_e15_tt6%26_nc_cat%3D105%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0NTAyMTQ0ODY4NjQ5MDY1ODE4MTgzMzIwOTg5NDUzMzkx.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3D58cdad%26efg%3DeyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%253D%26_nc_ohc%3DRS4B82pVcSYQ7kNvwEW4NE-%26_nc_oc%3DAdr43z7iitBSF9Xf-E6Q0uDUhkdghsrrg_FQ4vl9PEB98Wee_azj2SCe0E0ujvjjvLIjfzwAH2de7ovPO_AX0lM_%26_nc_zt%3D23%26_nc_ht%3Dscontent-gig4-2.cdninstagram.com%26_nc_gid%3Dt0tXC4qKtAgPG-HOsGjXcg%26_nc_ss%3D7b7a8%26_nc_ct%3DFQQ1Ciw8FQgVDiUEAAAA%26oh%3D00_AQX03iKwvbvTLnyzNB3I1iJYgBkjT5Xq_oI2u5qGzKTqrg%26oe%3D6B1F5AD3&w=900&h=846&fit=cover&a=top&output=jpg&q=85';
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -314,17 +314,17 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 
 export const siteConfig: SiteConfig = {
   professional: {
-    name: 'Marina Duarte',
-    shortName: 'Marina Duarte',
-    title: 'Nutricionista Clínica e Esportiva',
+    name: 'Viviane Boniolo',
+    shortName: 'Viviane Boniolo',
+    title: 'Nutricionista',
     registration: '',
     cityTag: 'Atendimento Presencial e Online',
     bio: {
       eyebrow: 'Apresentação',
-      heading: 'Conheça Marina Duarte',
+      heading: 'Conheça Viviane Boniolo',
       lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
       paragraphs: [
-        'O trabalho de Marina Duarte parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
+        'O trabalho de Viviane Boniolo parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
         'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
       ],
       pillars: [
@@ -344,16 +344,16 @@ export const siteConfig: SiteConfig = {
     },
     portrait: {
       src: portraitMarinaImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Marina Duarte em ambiente claro de consultório.',
-      objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Marina Duarte.',
+      alt: 'Retrato de Viviane Boniolo, nutricionista, em ambiente claro.',
+      objectPosition: '50% 35%',
+      caption: 'Viviane Boniolo, nutricionista.',
     },
   },
   brand: {
     logo: {
-      wordmark: 'Marina Duarte',
-      monogram: 'MD',
-      descriptor: 'Nutricionista Clínica e Esportiva',
+      wordmark: 'Viviane Boniolo',
+      monogram: 'VB',
+      descriptor: 'Nutricionista',
     },
     colors: {
       warmWhite: '#F7F5EF',
@@ -368,10 +368,10 @@ export const siteConfig: SiteConfig = {
     },
   },
   hero: {
-    identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    identification: 'Viviane Boniolo • Nutricionista',
+    headline: 'Perder a barriga da menopausa com leveza',
     subheadline:
-      'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
+      'Acompanhamento nutricional para mulheres 40+ que querem recuperar energia, dormir melhor e se sentir bem no próprio corpo, sem dietas malucas.',
     primaryCta: {
       label: 'Agendar minha consulta',
       href: '#pre-contato',
@@ -398,10 +398,10 @@ export const siteConfig: SiteConfig = {
     covers: {
       desktopSrc: heroCoverDesktopImg,
       desktopAlt:
-        'Imagem ilustrativa de Marina Duarte em mesa de atendimento nutricional iluminada por luz natural.',
+        'Mesa de atendimento nutricional iluminada por luz natural.',
       mobileSrc: heroCoverMobileImg,
       mobileAlt:
-        'Retrato vertical ilustrativo de Marina Duarte em ambiente acolhedor de atendimento.',
+        'Ambiente acolhedor de atendimento nutricional.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
