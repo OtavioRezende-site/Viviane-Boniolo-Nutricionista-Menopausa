@@ -441,11 +441,11 @@ export const siteConfig: SiteConfig = {
           shortDescription:
             'O método da Viviane para perder a barriga da menopausa com alimentação prática e constância.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'Um caminho estruturado para reorganizar a alimentação, o jantar e a rotina, com acompanhamento próximo e metas realistas para mulheres 40+.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Reorganização do jantar e da rotina alimentar',
+            'Plano alimentar prático para o dia a dia',
+            'Acompanhamento próximo durante o processo',
           ],
           image: {
             src: areaEsportivaImg,
@@ -484,7 +484,7 @@ export const siteConfig: SiteConfig = {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo pré-contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
+            'Alinhamento inicial pelo WhatsApp para entender seu objetivo, preferência de formato e disponibilidade de horário.',
         },
         {
           step: '02',
@@ -541,7 +541,7 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Atendimento',
       title: 'Presencial e online, adaptados ao seu dia.',
       subtitle:
-        'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
+        'Duas formas de atendimento para acompanhar a sua preferência de deslocamento e agenda.',
       items: [
         {
           id: 'presencial',
@@ -619,8 +619,8 @@ export const siteConfig: SiteConfig = {
           id: 'acompanhamento-inicial',
           name: 'Acompanhamento Inicial',
           purpose: 'Ponto de partida',
-          price: 'R$ 290',
-          priceNote: 'Valor ilustrativo · consulta única',
+          price: '',
+          priceNote: 'Valor informado no WhatsApp',
           description:
             'Indicado para mapear sua rotina atual, estruturar as primeiras escolhas e sair com um planejamento claro e aplicável.',
           includedFeatureIds: [
@@ -635,8 +635,8 @@ export const siteConfig: SiteConfig = {
           id: 'acompanhamento-intermediario',
           name: 'Acompanhamento Intermediário',
           purpose: 'Consolidação prática',
-          price: 'R$ 690',
-          priceNote: 'Valor ilustrativo · ciclo bimestral',
+          price: '',
+          priceNote: 'Valor informado no WhatsApp',
           description:
             'Pensado para acompanhar sua adaptação ao plano inicial, revisar dificuldades do cotidiano e calibrar estratégias.',
           includedFeatureIds: [
@@ -653,8 +653,8 @@ export const siteConfig: SiteConfig = {
           id: 'acompanhamento-avancado',
           name: 'Acompanhamento Avançado',
           purpose: 'Suporte completo em ciclos',
-          price: 'R$ 1.190',
-          priceNote: 'Valor ilustrativo · ciclo trimestral',
+          price: '',
+          priceNote: 'Valor informado no WhatsApp',
           description:
             'Voltado a quem busca evolução contínua, ajustes recorrentes de rotina ou treinos e suporte próximo em todas as fases.',
           highlight: true,
@@ -841,7 +841,7 @@ export const siteConfig: SiteConfig = {
       steps: true,
       differentials: true,
       modalities: true,
-      plans: true,
+      plans: false,
       testimonials: false,
       preContact: true,
       faq: true,
